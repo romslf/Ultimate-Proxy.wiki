@@ -1,7 +1,7 @@
 # Ressources
 * [🏠 Home][home]
 * [⚙ Configuration Documentation][conf]
-* [💰 Bonus Feature (Miner fee reduction)][bonus]
+* [💰 Bonus Feature (Fee reduction)][bonus]
 
 [home]: https://github.com/romslf/Ultimate-Proxy/wiki/home
 [conf]: https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation
