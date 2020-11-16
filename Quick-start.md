@@ -44,6 +44,9 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 In your miner configuration, just replace you current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#proxyport) and not [StatsPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsport))
 
 ## Monitor
+1. Pressing H key when in UltimateProxy.exe will print you all shortcuts
+2. Pressing M key will display you per miner and total statistics
+
 If you enabled [StatsServer](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsserver), you should be able to access:
 1. `youProxyIp:StatsPort/console`, to get the last logs of UltimateProxy
 2. `youProxyIp:StatsPort/miners`, to get all miners statistics (For both online/offline miners)
