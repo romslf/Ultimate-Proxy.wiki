@@ -159,7 +159,7 @@
 * **Description**: Enable the Bonus mode.
 * **Notes**:
  1. This will save you 50% of the DevFee from some mining software.
- 2. See [Bonus]() for more information on how to make it work.
+ 2. See [Bonus](https://github.com/romslf/Ultimate-Proxy/wiki/bonus) for more information on how to make it work.
 * **Example**:
 ```
   "Bonus": true,
