@@ -1,0 +1,49 @@
+# How to setup Ultimate Proxy
+1. [📁 Download](#download)
+2. [⚙ Configure](#configure)
+3. 🚀 Run
+    - [Windows](#windows)
+    - [Linux](#linux)
+4. [🔌 Connect](#connect)
+5. [📊 Monitor](#monitor)
+
+## Download
+All platforms (Windows/Linux): 
+
+[Latest release](https://github.com/romslf/Ultimate-Proxy/releases/latest)
+
+[All releases](https://github.com/romslf/Ultimate-Proxy/releases)
+
+## Configure
+> For more information about each parameter, please click on it, or browse them all [here](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation)
+
+> ℹ If you made a mistake or deleted your config, just run **UltimateProxy.exe** and it will create a default one for you.
+
+With a text editor, open `config.json`, then:
+1. Edit [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#coin) to the crypto that you want to mine. _(Please see [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#coin) to know wich values are availaible)_
+2. Edit [WalletAddress](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#walletaddress) with you personal [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#coin) address.
+3. If [Bonus](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#bonus) is `true`:
+    * **Local network**: then you need to read [this](https://github.com/romslf/Ultimate-Proxy/wiki/bonus).
+    * **From a VPS**: Just make sure that [DotRigName](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#dotrigname) or [SlashRigName](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#slashrigname) is true. And that you miner config look like the following example (Claymore v15): `-ewal YOUR_ADDRESS.Rig001 -eworker Rig001` or `-ewal YOUR_ADDRESS/Rig001 -eworker Rig001`
+    * Or set it to false if you want
+
+## Run
+Get inside the root Ultimate Proxy folder and do one of the following:
+
+### Windows
+* Double click the `UltimateProxy.exe` (This will load `config.json`)
+* Using a terminal like `cmd.exe`, type `UltimateProxy.exe` (This will load `config.json`)
+* Using a terminal like `cmd.exe`, type `UltimateProxy.exe myConfigName.json` (This will load `myConfigName.json`)
+* Create a `start-COIN.cmd` and write the following in `UltimateProxy.exe myCoinConfig.json`, you can create a shortcut of this file (This will load `myCoinConfig.json`)
+
+### Linux (Tested on Ubuntu 18.04 LTS)
+* Run `./UltimateProxy.exe` (This will load `config.json`)
+* Run `./UltimateProxy.exe myConfigName.json` (This will load `myConfigName.json`)
+
+## Connect
+In your miner configuration, just replace you current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#proxyport) and not [StatsPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsport))
+
+## Monitor
+If you enabled [StatsServer](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsserver), you should be able to access:
+1. `youProxyIp:StatsPort/console`, to get the last logs of UltimateProxy
+2. `youProxyIp:StatsPort/miners`, to get all miners statistics (For both online/offline miners)
