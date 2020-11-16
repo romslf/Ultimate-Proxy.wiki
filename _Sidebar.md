@@ -1,7 +1,7 @@
 # Ressources
 * [🏠 Home][home]
 * [⚙ Configuration Documentation][conf]
-* [💰 Bonus][bonus]
+* [💰 Bonus Feature][bonus]
 
 [home]: https://github.com/romslf/Ultimate-Proxy/wiki/home
 [conf]: https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation
