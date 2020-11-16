@@ -41,7 +41,7 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 * Run `./UltimateProxy.exe myConfigName.json` (This will load `myConfigName.json`)
 
 ## Connect
-In your miner configuration, just replace you current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#proxyport) and not [StatsPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsport))
+In your miner configuration, just replace your current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#proxyport) and not [StatsPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsport))
 
 ## Monitor
 1. Pressing H key when in UltimateProxy.exe will print you all shortcuts
