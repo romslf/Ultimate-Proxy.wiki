@@ -41,7 +41,7 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 
 2. Install **screen** using your package manager, for Ubuntu `sudo apt install screen`. _This will help you to run Ultimate Proxy in background and manage multiple instances._
 
-3. Create a new screen, using `screen -S Name`
+3. Create a new screen, use `screen -S Name`
 
 4. Run one of the following
     * `./UltimateProxy.exe` (This will load `config.json`)
