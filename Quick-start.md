@@ -36,9 +36,20 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 * Using a terminal like `cmd.exe`, type `UltimateProxy.exe myConfigName.json` (This will load `myConfigName.json`)
 * Create a `start-COIN.cmd` and write the following in `UltimateProxy.exe myCoinConfig.json`, you can create a shortcut of this file (This will load `myCoinConfig.json`)
 
-### Linux (Tested on Ubuntu 18.04 LTS)
-* Run `./UltimateProxy.exe` (This will load `config.json`)
-* Run `./UltimateProxy.exe myConfigName.json` (This will load `myConfigName.json`)
+### Linux
+1. Install [Mono](https://www.mono-project.com/download/stable/#download-lin). _This will let you run the same .exe as Windows on Linux._
+
+2. Install **screen** using your package manager, for Ubuntu `sudo apt install screen`. _This will help you to run Ultimate Proxy in background and manage multiple instances._
+
+3. Create a new screen, using `screen -S Proxy`
+
+4. Run one of the following
+    * `./UltimateProxy.exe` (This will load `config.json`)
+    * `./UltimateProxy.exe myConfigName.json` (This will load `myConfigName.json`)
+
+5. To exit the screen without closing Ultimate Proxy, press `Ctrl + a + d`, to exit the screen and close Ultimate Proxy, press `Ctrl + c`
+
+6. To get back to a Ultimate Proxy screen, use `screen -r Proxy`
 
 ## Connect
 In your miner configuration, just replace your current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#proxyport) and not [StatsPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsport))
