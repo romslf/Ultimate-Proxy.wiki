@@ -41,7 +41,7 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 
 2. Install **screen** using your package manager, for Ubuntu `sudo apt install screen`. _This will help you to run Ultimate Proxy in background and manage multiple instances._
 
-3. Create a new screen, using `screen -S Proxy`
+3. Create a new screen, using `screen -S Name`
 
 4. Run one of the following
     * `./UltimateProxy.exe` (This will load `config.json`)
@@ -49,7 +49,7 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 
 5. To exit the screen without closing Ultimate Proxy, press `Ctrl + a + d`, to exit the screen and close Ultimate Proxy, press `Ctrl + c`
 
-6. To get back to a Ultimate Proxy screen, use `screen -r Proxy`
+6. To list all screens use `screen ls`. To get back to a screen, use `screen -r Name`
 
 ## Connect
 In your miner configuration, just replace your current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#proxyport) and not [StatsPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsport))
