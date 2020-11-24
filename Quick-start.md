@@ -49,7 +49,7 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 
 5. To exit the screen without closing Ultimate Proxy, press `Ctrl + a + d`, to exit the screen and close Ultimate Proxy, press `Ctrl + c`
 
-6. To list all screens use `screen ls`. To get back to a screen, use `screen -r Name`
+6. To list all screens use `screen -ls`. To get back to a screen, use `screen -r Name`
 
 ## Connect
 In your miner configuration, just replace your current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#proxyport) and not [StatsPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsport))
