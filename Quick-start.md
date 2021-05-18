@@ -44,8 +44,8 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 3. Create a new screen, use `screen -S Name`
 
 4. Run one of the following
-    * `./UltimateProxy.exe` (This will load `config.json`)
-    * `./UltimateProxy.exe myConfigName.json` (This will load `myConfigName.json`)
+    * `mono UltimateProxy.exe` (This will load `config.json` or create it and ask you to edit it)
+    * `mono UltimateProxy.exe myConfigName.json` (This will load `myConfigName.json`)
 
 5. To exit the screen without closing Ultimate Proxy, press `Ctrl + a + d`, to exit the screen and close Ultimate Proxy, press `Ctrl + c`
 
