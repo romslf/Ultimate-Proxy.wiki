@@ -57,7 +57,7 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 In your miner configuration, just replace your current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#proxyport) and not [StatsPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsport))
 
 # Monitor
-## Online dashboard interface
+## Online dashboard interface (from v1.3.2.1)
 A free online dashboard is available to monitor an unlimited number of proxies at once.
 
 You can find it here: [https://up.pragma-solutions.fr/](https://up.pragma-solutions.fr/)
