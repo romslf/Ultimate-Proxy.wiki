@@ -1,7 +1,7 @@
 # How to setup Ultimate Proxy
 1. [📁 Download](#download)
 2. [⚙ Configure](#configure)
-3. 🚀 Run
+3. [🚀Run](#run)
     - [Windows](#windows)
     - [Linux](#linux)
 4. [🔌 Connect](#connect)
@@ -28,6 +28,8 @@ With a text editor, open `config.json`, then:
     * Or set it to false if you want
 
 ## Run
+**I Highly recommend to use a process manager like [PM2](https://pm2.keymetrics.io/docs/usage/pm2-doc-single-page/) to handle crash or computer/VM reboot.**
+
 Get inside the root Ultimate Proxy folder and do one of the following:
 
 ### Windows
