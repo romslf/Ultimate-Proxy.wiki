@@ -95,7 +95,7 @@
  1. It will listen on `yourProxyIP:StatsPort`.
  2. Endpoints are `/console` and `/miners`.
  3. `/console` Display an emulation of the proxy console.
- 4. `/miners` Return workers in JSON format
+ 4. `/miners` Return miners in JSON format
 * **Example**:
 ```
   "ApiServer": true,
