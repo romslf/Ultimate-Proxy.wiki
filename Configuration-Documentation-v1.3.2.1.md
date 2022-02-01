@@ -8,15 +8,15 @@
 5. [API server](#apiserver)
     - [API port](#statsport)
 6. [Coin](#coin)
-    - [Replace wallet](#replacewallet)
+7. [Replace wallet](#replacewallet)
     - [Wallet address](#walletaddress)
-7. [Worker](#worker)
-8. [Email](#worker)
-9. [Rig statistics](#rigstats)
+8. [Worker](#worker)
+9. [Email](#worker)
+10. [Rig statistics](#rigstats)
     - [Rig statistics interval](#stastintervalseconds)
-10. [Check update](#checkupdate)
-11. [Log to file](#log)
-12. [Debug](#debug)
+11. [Check update](#checkupdate)
+12. [Log to file](#log)
+13. [Debug](#debug)
 ***
 
 ## allowedAddresses
