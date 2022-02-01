@@ -57,15 +57,6 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 In your miner configuration, just replace your current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#proxyport) and not [StatsPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsport))
 
 # Monitor
-## In Software
-1. Pressing H key when in UltimateProxy.exe will print you all shortcuts
-2. Pressing M key will display you per miner and total statistics
-
-## From another computer in localnetwork or behind a reverse proxy
-If you enabled [StatsServer](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsserver), you should be able to access:
-1. `youProxyIp:StatsPort/console`, to get the last logs of UltimateProxy
-2. `youProxyIp:StatsPort/miners`, to get all miners statistics (For both online/offline miners)
-
 ## Online dashboard interface
 A free online dashboard is available to monitor an unlimited number of proxies at once.
 
@@ -74,3 +65,12 @@ You can find it here: [https://up.pragma-solutions.fr/](https://up.pragma-soluti
 First it will bring you to the 'proxies' page, you need to enter a name, your proxy ip (`http://localhost` if the proxy is on the machine from wich you access the dashboard, or preceded by `https://` if behind a reverse proxy), finally the ApiPort that you configured (4445 by default). 
 
 Then hit save, now you can go back to the dashboard page, you can see all your connected workers as well as an estimate earning.
+
+## In Software
+1. Pressing H key when in UltimateProxy.exe will print you all shortcuts
+2. Pressing M key will display you per miner and total statistics
+
+## From another computer in localnetwork or behind a reverse proxy
+If you enabled [StatsServer](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsserver), you should be able to access:
+1. `youProxyIp:StatsPort/console`, to get the last logs of UltimateProxy
+2. `youProxyIp:StatsPort/miners`, to get all miners statistics (For both online/offline miners)
