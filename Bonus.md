@@ -1,3 +1,5 @@
+**Only available in v1.1.1.0**
+
 # What is the **Bonus** field in the config.json ?
 Its pretty simple, it will redirect 50% of the miner DevFee (If there is any) of the software that you are using to [WalletAddress](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#walletaddress).
 
