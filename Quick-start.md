@@ -21,7 +21,7 @@ All platforms (Windows/Linux):
 
 With a text editor, open `config.json`, then:
 1. Edit [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#coin) to the crypto that you want to mine. _(Please see [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#coin) to know wich values are availaible)_
-2. Edit [WalletAddress](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#walletaddress) with you personal [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#coin) address.
+2. Edit [Wallet](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#wallet) with you personal [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#coin) address.
 
 ## Run
 **I Highly recommend to use a process manager like [PM2](https://pm2.keymetrics.io/docs/usage/pm2-doc-single-page/) to handle crash or computer/VM reboot.**
