@@ -6,7 +6,7 @@
 3. [Ratio window time](#ratiowindowtimehours)
 4. [Proxy port](#apiport)
 5. [API server](#apiserver)
-    - [API port](#statsport)
+    - [API port](#apiport)
 6. [Coin](#coin)
 7. [Wallet address](#wallet)
 8. [Worker](#worker)
