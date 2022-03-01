@@ -8,7 +8,7 @@
 5. [API server](#apiserver)
     - [API port](#statsport)
 6. [Coin](#coin)
-7. [Wallet address](#walletaddress)
+7. [Wallet address](#wallet)
 8. [Worker](#worker)
 9. [Email](#worker)
 10. [Rig statistics](#rigstats)
