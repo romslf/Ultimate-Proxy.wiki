@@ -67,6 +67,6 @@ Then hit save, now you can go back to the dashboard page, you can see all your c
 2. Pressing M key will display you per miner and total statistics
 
 ## From another computer in localnetwork or behind a reverse proxy
-If you enabled [StatsServer](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#apiserver), you should be able to access:
-1. `youProxyIp:StatsPort/console`, to get the last logs of UltimateProxy
-2. `youProxyIp:StatsPort/miners`, to get all miners statistics (For both online/offline miners)
+If you enabled [ApiServer](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#apiserver), you should be able to access:
+1. `youProxyIp:ApiPort/console`, to get the last logs of UltimateProxy
+2. `youProxyIp:ApiPort/miners`, to get all miners statistics (For both online/offline miners)
