@@ -15,17 +15,13 @@ All platforms (Windows/Linux):
 [All releases](https://github.com/romslf/Ultimate-Proxy/releases)
 
 ## Configure
-> For more information about each parameter, please click on it, or browse them all [here](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation)
+> For more information about each parameter, please click on it, or browse them all [here](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1)
 
 > ℹ If you made a mistake or deleted your config, just run **UltimateProxy.exe** and it will create a default one for you.
 
 With a text editor, open `config.json`, then:
-1. Edit [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#coin) to the crypto that you want to mine. _(Please see [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#coin) to know wich values are availaible)_
-2. Edit [WalletAddress](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#walletaddress) with you personal [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#coin) address.
-3. If [Bonus](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#bonus) is `true`:
-    * **Local network**: then you need to read [this](https://github.com/romslf/Ultimate-Proxy/wiki/bonus).
-    * **From a VPS**: Just make sure that [DotRigName](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#dotrigname) or [SlashRigName](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#slashrigname) is true. And that you miner config look like the following example (Claymore v15): `-ewal YOUR_ADDRESS.Rig001 -eworker Rig001` or `-ewal YOUR_ADDRESS/Rig001 -eworker Rig001`
-    * Or set it to false if you want
+1. Edit [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#coin) to the crypto that you want to mine. _(Please see [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#coin) to know wich values are availaible)_
+2. Edit [WalletAddress](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#walletaddress) with you personal [Coin](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#coin) address.
 
 ## Run
 **I Highly recommend to use a process manager like [PM2](https://pm2.keymetrics.io/docs/usage/pm2-doc-single-page/) to handle crash or computer/VM reboot.**
@@ -54,7 +50,7 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 6. To list all screens use `screen -ls`. To get back to a screen, use `screen -r Name`
 
 # Connect
-In your miner configuration, just replace your current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#proxyport) and not [StatsPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsport))
+In your miner configuration, just replace your current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#proxyport) and not [StatsPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#statsport))
 
 # Monitor
 ## Online dashboard interface (from v1.3.2.1)
@@ -71,6 +67,6 @@ Then hit save, now you can go back to the dashboard page, you can see all your c
 2. Pressing M key will display you per miner and total statistics
 
 ## From another computer in localnetwork or behind a reverse proxy
-If you enabled [StatsServer](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation#statsserver), you should be able to access:
+If you enabled [StatsServer](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#apiserver), you should be able to access:
 1. `youProxyIp:StatsPort/console`, to get the last logs of UltimateProxy
 2. `youProxyIp:StatsPort/miners`, to get all miners statistics (For both online/offline miners)
