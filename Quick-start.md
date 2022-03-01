@@ -50,7 +50,7 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 6. To list all screens use `screen -ls`. To get back to a screen, use `screen -r Name`
 
 # Connect
-In your miner configuration, just replace your current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#proxyport) and not [ApiPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1##apiport))
+In your miner configuration, just replace your current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#proxyport) and not [ApiPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#apiport))
 
 # Monitor
 ## Online dashboard interface (from v1.3.2.1)
