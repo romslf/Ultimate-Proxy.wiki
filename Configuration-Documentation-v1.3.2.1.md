@@ -117,7 +117,7 @@
 * **Type**: String
 * **Description**: The coin you want to mine.
 * **Notes**:
- 1. Support the following values: ETH, ETC, BEAM.
+ 1. Support the following values: ETH, ETC, TON, BEAM.
 * **Example**:
 ```
   "Coin": "ETH",
