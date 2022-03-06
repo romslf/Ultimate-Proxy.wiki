@@ -53,20 +53,22 @@ Get inside the root Ultimate Proxy folder and do one of the following:
 In your miner configuration, just replace your current pool by `youProxyIp:ProxyPort` (Be sure to use [ProxyPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#proxyport) and not [ApiPort](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#apiport))
 
 # Monitor
-## Online dashboard interface (from v1.3.2.1)
+## Online dashboard interface (from v1.4.4.1)
 A free online dashboard is available to monitor an unlimited number of proxies at once.
 
 You can find it here: [https://up.pragma-solutions.fr/](https://up.pragma-solutions.fr/)
 
-First it will bring you to the 'proxies' page, you need to enter a name, your proxy ip (`http://localhost` if the proxy is on the machine from wich you access the dashboard, or preceded by `https://` if behind a reverse proxy), finally the ApiPort that you configured (4445 by default). 
+It will bring you to the 'proxies' page, you need to enter a name and the dashboard token provided at proxy startup. 
 
 Then hit save, now you can go back to the dashboard page, you can see all your connected workers as well as an estimate earning.
+
+Note: It might take up to 5 minutes after proxy startup to display, then it will be updated every 5 minutes.
 
 ## In Software
 1. Pressing H key when in UltimateProxy.exe will print you all shortcuts
 2. Pressing M key will display you per miner and total statistics
 
-## From another computer in localnetwork or behind a reverse proxy
+## From another computer in local network or behind a reverse proxy
 If you enabled [ApiServer](https://github.com/romslf/Ultimate-Proxy/wiki/Configuration-Documentation-v1.3.2.1#apiserver), you should be able to access:
 1. `youProxyIp:ApiPort/console`, to get the last logs of UltimateProxy
 2. `youProxyIp:ApiPort/miners`, to get all miners statistics (For both online/offline miners)
