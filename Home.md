@@ -1,4 +1,4 @@
-Welcome to the **Ultimate-Proxy** wiki ! 🚀👋
+Welcome to the **Ultimate-Proxy** wiki ! 🚀👋 (Outdated, please refer to 'Docs/' folder in release archive for now, or come ask for help on [Discord](https://discord.gg/zWsTZXBYYq))
 
 **`As always, keep in mind that this software and therefore this Wiki is in development.`**
 
